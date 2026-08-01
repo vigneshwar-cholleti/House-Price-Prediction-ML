@@ -1,0 +1,9 @@
+*.ipynb_checkpoints/
+
+model.pkl
+pipeline.pkl
+
+input.csv
+output.csv
+
+*.pdf
